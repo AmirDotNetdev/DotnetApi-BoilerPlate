@@ -1,0 +1,182 @@
+# =========================================================
+# .NET / ASP.NET Core / Web API / EF Core
+# =========================================================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Publish output
+[Pp]ublish/
+**/[Pp]ublish/
+**/app.publish/
+**/[Bb]in/**/[Pp]ublish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# NuGet
+packages/
+!packages/build/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+logs/
+Logs/
+
+# Test results
+TestResults/
+[Tt]est[Rr]esult*/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+coverage.xml
+coverage.json
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+
+# IIS Express
+/.vs/config/
+/iisexpress/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# SQL Server / LocalDB
+*.mdf
+*.ldf
+App_Data/*.mdf
+App_Data/*.ldf
+
+# Azure / Publish profiles
+*.PublishSettings
+*.pubxml.user
+
+# اگر فایل‌های PublishProfiles حاوی اطلاعات حساس هستند، این خط را فعال نگه دار
+Properties/PublishProfiles/
+**/Properties/PublishProfiles/
+
+# Entity Framework
+*.edmx.diagram
+
+# Generated files
+Generated_Code/
+
+# Runtime uploaded files
+[Uu]ploads/
+**/[Uu]ploads/
+wwwroot/uploads/
+wwwroot/files/
+
+# User secrets / local configs
+**/secrets.json
+appsettings.Local.json
+appsettings.*.Local.json
+
+# اگر داخل appsettings.Development.json اطلاعات حساس داری، این خط را از کامنت خارج کن
+# appsettings.Development.json
+
+
+# =========================================================
+# React / Node.js
+# =========================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+build/
+dist/
+**/build/
+**/dist/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Package manager cache
+.npm/
+.yarn/
+.pnpm-store/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+
+
+# =========================================================
+# Docker
+# =========================================================
+
+docker-compose.override.yml
+
+
+# =========================================================
+# Temporary / Backup files
+# =========================================================
+
+*.tmp
+.vs/
+**/.vs/
+*.temp
+*.bak
+*.cache
+~$*
+*.swp
+*.orig
+Backup*/
+
+
+# =========================================================
+# Archives
+# =========================================================
+
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+
+# =========================================================
+# OS files
+# =========================================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
